@@ -460,3 +460,72 @@ body.subPageBody .markdown-body a { color: var(--violet-deep); }
   .ap-hero__cta .ap-storebadge, .ap-cta__row .ap-storebadge { width: 100%; text-align: center; }
   .ap-hero__cta .ap-storebadge img, .ap-cta__row .ap-storebadge img { margin: 0 auto; }
 }
+
+/* ---- sublease-only home (2026-12-01) ---- */
+.ap-free { margin-top: 18px; display: inline-block; padding: 9px 18px; border-radius: 999px; background: rgba(139, 48, 232, 0.09); border: 1px solid rgba(139, 48, 232, 0.24); color: var(--ink); font-size: 16px; }
+.ap-free b { font-weight: 600; color: var(--violet-deep); }
+
+/* ---- editorial collage art (2026-12-01) ----
+   Original SVG drawings in assets/art/ (row houses, floor plan, door, five-city map,
+   zero price tag, postcard). Decorative only: every <img> has alt="" + aria-hidden. */
+.ap-art { display: block; width: 100%; height: auto; border-radius: 8px; }
+
+/* hero: copy left, collage right */
+.ap-hero--split { padding: 68px 0 88px; }
+.ap-hero--split .ap-hero__in {
+  max-width: none; text-align: left; display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); gap: 64px; align-items: center;
+}
+.ap-hero--split .ap-h1 { font-size: clamp(44px, 5.6vw, 76px); }
+.ap-hero--split .ap-lede { margin-left: 0; margin-right: 0; }
+.ap-hero--split .ap-hero__cta { justify-content: flex-start; }
+
+/* phone screenshots sit on a collage backdrop */
+.ap-shots {
+  padding: 46px 30px 50px; border-radius: 8px;
+  background: url('art/shots.svg') center / cover no-repeat;
+}
+
+/* step cards: label chip, tall art, bold title, one line */
+.ap-cards {
+  list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px; margin-top: 72px;
+}
+.ap-card__label {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 14px;
+  font-size: 15px; color: var(--ink-2);
+}
+.ap-chip {
+  font-family: var(--mono); font-size: 12px; line-height: 1; padding: 6px 13px;
+  border-radius: 999px; background: #e9e2d5; color: var(--ink-2);
+}
+.ap-card__title {
+  font-family: var(--sans); font-weight: 600; font-size: 24px; line-height: 1.2;
+  letter-spacing: -0.012em; color: var(--ink); margin-top: 20px;
+}
+.ap-card p { margin-top: 8px; color: var(--ink-2); font-size: 16.5px; line-height: 1.5; }
+
+/* join the feed: copy left, postcard right */
+.ap-join {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 64px; align-items: center;
+}
+.ap-join .ap-cta__row { justify-content: flex-start; }
+
+@media (max-width: 900px) {
+  .ap-hero--split .ap-hero__in, .ap-join { grid-template-columns: 1fr; gap: 40px; }
+  .ap-hero__art, .ap-join__art { max-width: 560px; }
+  .ap-cards { grid-template-columns: 1fr; gap: 44px; margin-top: 54px; }
+  .ap-card .ap-art { max-width: 460px; }
+}
+@media (max-width: 720px) {
+  .ap-hero--split { padding: 44px 0 56px; }
+  .ap-shots { padding: 30px 18px 34px; }
+}
+@media (max-width: 460px) {
+  /* the split hero and the join block read left-aligned on a phone */
+  .ap-hero--split .ap-hero__cta, .ap-join .ap-cta__row { align-items: flex-start; }
+  .ap-hero--split .ap-hero__cta .ap-storebadge, .ap-join .ap-cta__row .ap-storebadge { width: auto; }
+  .ap-hero--split .ap-hero__cta .ap-storebadge img, .ap-join .ap-cta__row .ap-storebadge img { margin: 0; }
+  .ap-join .ap-cta__row .ap-btn { width: auto; }
+}

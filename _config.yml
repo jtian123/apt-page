@@ -1,6 +1,6 @@
 url                                       : https://www.app.westapt.com
 #page title
-page_title                                : "Apateu — The AI housing discovery engine for Gen Z students"
+page_title                                : "Apateu — Sublease platform for Gen Z students"
 
 # App Info
 ios_app_id                                : 6745530032                                # Required. Enter iOS app ID to automatically populate name, price and icons (e.g. 718043190).
@@ -14,11 +14,11 @@ presskit_download_link                    :                                     
 app_icon                                  : assets/logo.png                      # Automatically populates if not set and if iOS app ID is set.  Otherwise enter path to icon file manually.
 app_name                                  : Apateu                                         # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
 app_price                                 :                                           # Automatically populates if not set and if iOS app ID is set.  Otherwise enter manually.
-app_description                           : "Apateu is the AI housing discovery engine for Gen Z students — search 4,700+ indexed apartment buildings and verified student subleases in plain English across LA, New York, Boston, Seattle and the Bay Area."
+app_description                           : "Apateu is the free sublease platform for Gen Z students — subleases and short-term rentals in Los Angeles, Seattle, the Bay Area, New York and Boston. No fees."
 
 # Hero Section Content
-hero_title                                : "The AI housing discovery engine for Gen Z students"
-hero_subtitle                             : "Apartment + sublease search, finally AI-native."
+hero_title                                : "Sublease platform for Gen Z students"
+hero_subtitle                             : "Sublease + short-term rental."
 
 # Image Assets - Centralized image management
 # University Alumni Section
